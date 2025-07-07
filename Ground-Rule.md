@@ -2,7 +2,8 @@
 
 ---
 
-## <details><summary>📦 ERD 주요 테이블 구성
+<details>
+<summary><h2>📦 ERD 주요 테이블 구성</h2></summary>
 
 - `User`: 카카오 유저 정보  
 - `Auth`: OAuth2 인증 정보  
@@ -16,12 +17,12 @@
 - `SentNews`: 실제 전송된 기사 저장용 (백업용)  
 
 > 외래키 및 기본키는 각 테이블 정의와 함께 명확하게 설정되어 있음.
-</summary>
 </details>
 
 ---
 
-## <details><summary>📘 팀 컨벤션 룰</summary>
+<details>
+<summary><h2>📘 팀 컨벤션 룰</h2></summary>
 
 <br>
 
@@ -31,7 +32,8 @@
 
 ---
 
-## <details><summary>🤝 팀 운영 규칙</summary>
+<details>
+<summary><h2>🤝 팀 운영 규칙</h2></summary>
 
 ### ✅ 스크럼
 - 매일 GitHub Wiki에 스크럼 기록 (업무 공유 및 이슈 확인)
@@ -48,7 +50,8 @@
 
 ---
 
-## <details><summary>🌱 Spring Boot 컨벤션</summary>
+<details>
+<summary><h2>🌱 Spring Boot 컨벤션</h2</summary>
 
 ### 📌 네이밍 규칙
 - 클래스: `UserService`, `NewsController`
@@ -63,7 +66,8 @@
 
 ---
 
-## <details><summary>🛠 Database 컨벤션</summary>
+<details>
+<summary><h2>🛠 Database 컨벤션</h2></summary>
 
 ### 테이블/컬럼명: PascalCase
 - **테이블**: `User`, `UserSettings`, `News`, `UserNewsHistory`
@@ -78,10 +82,13 @@
 
 ---
 
-## <details><summary>🐙 Git 커밋 컨벤션 (Gitmoji)</summary>
+<details>
+<summary><h2>🐙 Git 커밋 컨벤션 (Gitmoji)</h2></summary>
 
-| 아이콘 | 타이틀 | 설명 |
-| --- | --- | --- |-----|
+<br>
+
+| 아이콘 | 타이틀 | 설명 | 메시지 |
+| --- | --- | --- | --- |
 | ✨ | [기능 추가] | 새 기능 | Introduce new features. |
 | 💡 | [주석 추가] | 주석 추가/수정 | Add or update comments in source code. |
 | 🔥 | [코드 제거] | 코드/파일 삭제 | Remove code or files. |
@@ -115,6 +122,7 @@
 | 🗃 | [DB 변경] | 데이터베이스 관련 수정 | Perform database related changes. |
 | 🔊 | [로그 업데이트] | 로그 추가/수정 | Add or update logs. |
 | 🙈 | [.gitignore] | .gitignore 추가/수정 | Add or update a .gitignore file. |
+
 </details>
 
 ---
