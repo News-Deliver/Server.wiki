@@ -4,7 +4,7 @@
 
 - 브랜치 전략: `master` / `develop` / `feature/기능명`
 - 스크럼 & 코드리뷰 일정: `매일`, `7/11`, `7/18`
-- 주요 테이블: `User`, `Setting`, `News`, `History`
+- 주요 테이블: `Auth`, `User`, `Setting`, `News`, `History` , `Hot_topic`
 - 커밋 메시지 규칙: **Gitmoji 사용**
 
 ---
