@@ -81,7 +81,7 @@
 ## <details><summary>🐙 Git 커밋 컨벤션 (Gitmoji)</summary>
 
 | 아이콘 | 타이틀 | 설명 |
-| --- | --- | --- |
+| --- | --- | --- |-----|
 | ✨ | [기능 추가] | 새 기능 | Introduce new features. |
 | 💡 | [주석 추가] | 주석 추가/수정 | Add or update comments in source code. |
 | 🔥 | [코드 제거] | 코드/파일 삭제 | Remove code or files. |
