@@ -1,91 +1,41 @@
-# 🛠 팀 컨벤션 & 데이터베이스 설계 문서
+# 🛠 팀 컨벤션 & DB 설계 개요
+
+## ✅ 핵심 요약
+
+- 브랜치 전략: `master` / `develop` / `feature/기능명`
+- 스크럼 & 코드리뷰 일정: `매일`, `7/11`, `7/18`
+- 주요 테이블: `User`, `Setting`, `News`, `History`
+- 커밋 메시지 규칙: **Gitmoji 사용**
+
+---
+
+## 🌿 브랜치 전략
+
+| 브랜치명 | 설명 |
+|----------|------|
+| `master` | 프로덕션 배포 브랜치 |
+| `develop` | 통합 개발 브랜치 |
+| `feature/xxx` | 기능 단위 개발 브랜치 (`feature/kakao-login` 등)
 
 ---
 
 <details>
-<summary><h2>📦 ERD 주요 테이블 구성</h2></summary>
+<summary><h2>📦 ERD 주요 테이블 구성 (클릭하여 펼치기)</h2></summary>
 
 - `User`: 카카오 유저 정보  
 - `Auth`: OAuth2 인증 정보  
 - `Setting`: 유저가 설정한 알림 시간/요일/키워드  
-- `SettingKeyword`: 키워드 수신 설정 (관심 키워드)  
-- `SettingBlockKeyword`: 키워드 제외 설정 (블랙리스트)  
-- `News`: 기사 정보 (제목, 요약, URL)  
-- `NewsSummary`: OpenAI로 요약된 기사 내용  
-- `HotTopic`: 일자별 핫토픽 키워드 순위  
-- `History`: 어떤 기사/설정이 언제 전송됐는지 로그  
-- `SentNews`: 실제 전송된 기사 저장용 (백업용)  
+- `SettingKeyword`, `SettingBlockKeyword`: 키워드 필터링  
+- `News`, `NewsSummary`: 기사 정보 및 요약  
+- `HotTopic`, `History`, `SentNews`: 전송 이력 및 통계 관리  
 
-> 외래키 및 기본키는 각 테이블 정의와 함께 명확하게 설정되어 있음.
+> 외래키 및 기본키는 각 테이블 정의와 함께 명확히 구성
 </details>
 
 ---
 
 <details>
-<summary><h2>📘 팀 컨벤션 룰</h2></summary>
-
-<br>
-
-> 모든 원칙은 우리의 성장과 공동의 목표 달성을 위해 존재합니다.  
-> 룰이 어렵거나 불편하면 팀과 함께 논의합니다.
-</details>
-
----
-
-<details>
-<summary><h2>🤝 팀 운영 규칙</h2></summary>
-
-### ✅ 스크럼
-- 매일 GitHub Wiki에 스크럼 기록 (업무 공유 및 이슈 확인)
-
-### ✅ 코드리뷰
-- 1차: `07.11` / 2차: `07.18`  
-- 각 파트(백엔드/프론트엔드) 별 진행
-
-### ✅ 회의 시간
-| 시간 | 내용 |
-|------|------|
-| TBD  | 회의 시간은 별도 공지 후 진행됩니다. |
-</details>
-
----
-
-<details>
-<summary><h2>🌱 Spring Boot 컨벤션</h2</summary>
-
-### 📌 네이밍 규칙
-- 클래스: `UserService`, `NewsController`
-- 메서드: `getUserSettings()`, `sendMessage()`
-- 변수: `deliveryTime`, `userKeywords`
-
-> ✅ 모두 camelCase 사용 (메서드, 변수), PascalCase는 클래스명
-
-### 📘 API 문서화
-- `SpringDoc OpenAPI` 기반 자동화된 Swagger 문서 사용
-</details>
-
----
-
-<details>
-<summary><h2>🛠 Database 컨벤션</h2></summary>
-
-### 테이블/컬럼명: PascalCase
-- **테이블**: `User`, `UserSettings`, `News`, `UserNewsHistory`
-- **컬럼**: `UserId`, `DeliveryTime`, `CreatedAt`, `IsActive`
-
-### 기본 컬럼
-- `Id`: Primary Key  
-- `created_at`: 생성일  
-- `updated_at`: 수정일  
-- `IsActive`: 활성 상태 여부
-</details>
-
----
-
-<details>
-<summary><h2>🐙 Git 커밋 컨벤션 (Gitmoji)</h2></summary>
-
-<br>
+<summary><h2>📘 Git 커밋 컨벤션 (Gitmoji 목록 보기)</h2></summary>
 
 | 아이콘 | 타이틀 | 설명 | 메시지 |
 | --- | --- | --- | --- |
@@ -127,11 +77,12 @@
 
 ---
 
-## <details><summary>🌿 브랜치 전략</summary>
+<details>
+<summary><h2>🔧 Spring / DB 컨벤션 (네이밍, 컬럼 기준 등)</h2></summary>
 
-| 브랜치명 | 설명 |
-|----------|------|
-| `master` | 프로덕션 배포 브랜치 |
-| `develop` | 통합 개발 브랜치 |
-| `feature/xxx` | 개별 기능 개발 브랜치 (예: `feature/kakao-login`) |
+- 클래스: `PascalCase`, 메서드/변수: `camelCase`
+- 테이블/컬럼: `PascalCase` → 예: `UserSettings`, `UserId`
+- 기본 컬럼: `Id`, `created_at`, `updated_at`, `IsActive`
+- API 문서 자동화: `SpringDoc` 기반
+
 </details>
