@@ -2,7 +2,7 @@
 
 ---
 
-## <details><summary>📦 ERD 주요 테이블 구성</summary>
+## <details><summary>📦 ERD 주요 테이블 구성
 
 - `User`: 카카오 유저 정보  
 - `Auth`: OAuth2 인증 정보  
@@ -16,6 +16,7 @@
 - `SentNews`: 실제 전송된 기사 저장용 (백업용)  
 
 > 외래키 및 기본키는 각 테이블 정의와 함께 명확하게 설정되어 있음.
+</summary>
 </details>
 
 ---
