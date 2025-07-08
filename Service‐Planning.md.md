@@ -55,11 +55,9 @@
 | 역할                  | 이름   | 주요 업무 |
 |-----------------------|--------|------------|
 | **Frontend + Setting** | 우찬우 | - 설정 페이지 구현<br>- 마이페이지/HotTopic UI<br>- 뉴스 스케줄러 구현 |
-| **Backend - Auth**    | 문준원 | - 카카오 로그인<br>- JWT 발급/검증<br>- 사용자 권한 관리 |
+| **Backend - Auth**    | 문준원 | - 카카오 로그인<br>- JWT 발급/검증<br>- 사용자 권한 관리  <br> 더보기 기능 (뉴스 추가 수집)<br>- AI 요약<br>- 전체 기획 및 일정 관리 |
 | **Backend - HotTopic**| 김원중 | - 키워드 집계 API<br>- ElasticSearch + Nori 분석<br>- 관련 뉴스 검색 |
 | **Backend - Message** | 정다음 | - Kakao API 연동<br>- Spring Batch 기반 뉴스 전송<br>- 발송 이력 저장 |
-| **Backend - Sub / PM**| 류성열 | - 더보기 기능 (뉴스 추가 수집)<br>- AI 요약<br>- 전체 기획 및 일정 관리 |
-
 ---
 
 ##  기능 요구사항 상세
