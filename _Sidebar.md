@@ -6,7 +6,7 @@
 - [📋 Ground Rule](Ground-Rule)
 - [🗒 Service Planning](Service‐Planning)
 - [🧑‍💻 회의](회의)
-
+- [📌 트러블슈팅](트러블슈팅)
 ---
 
 ## 🔧 기능구현
