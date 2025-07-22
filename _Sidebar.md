@@ -24,6 +24,7 @@
   - [⚙️ Config](Config)
   - [🚨 Exception](Exception)
   - [🔐 JWT](JWT)
+  - [📰 News](Global-News)
   - [🧠 NewsMonitoring](NewsMonitoring)
   - [🔑 OAuth2](OAuth2)
   - [🟥 Redis](Redis)
