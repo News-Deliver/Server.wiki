@@ -58,4 +58,3 @@ Scheduler → BatchService → News API → Repository + ES 저장
 
 ---
  
-> 질문이나 피드백은 코멘트 또는 PR로 남겨주세요!
