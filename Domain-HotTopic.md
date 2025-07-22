@@ -25,7 +25,15 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 <img width="532" height="740" alt="image" src="https://github.com/user-attachments/assets/acf13fc0-d2e9-44e3-b988-d7a61a4c6a06" />
 
 
-```
+| 계층         | 책임 설명                                                   |
+|--------------|-------------------------------------------------------------|
+| controller   | 사용자/관리자 API 요청을 받고 응답을 처리합니다.             |
+| service      | 핵심 로직 (핫토픽 계산, 캐싱 처리 등)을 담당합니다.          |
+| repository   | DB 조회 및 저장을 처리하는 JPA 인터페이스입니다.            |
+| entity       | DB 테이블과 매핑되는 핵심 모델입니다.                        |
+| dto          | API 응답 전용 데이터 전송 객체입니다.                        |
+| exception    | 도메인 전용 예외 처리 로직을 담당합니다.                    |
+
 
 ---
 
