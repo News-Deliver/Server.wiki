@@ -55,7 +55,7 @@
 - 사용자 맞춤 키워드, 수신 요일, 수신 시간 등을 포함한 설정을 등록합니다.
 - 연관된 Days / Keyword / BlockKeyword 정보도 함께 저장됩니다.
 
-```
+```http
 POST /api/setting
 ```
 
