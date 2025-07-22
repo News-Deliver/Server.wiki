@@ -24,7 +24,7 @@
   - [⚙️ Config](Global-Config)
   - [🚨 Exception](Global-Exception)
   - [🔐 JWT](Global-JWT)
-  - [[🟩 Kakao (Global)](Global-Kakao)
+  - [🟩 Kakao (Global)](Global-Kakao)
   - [📰 News](Global-News)
   - [🧠 NewsMonitoring](Global-NewsMonitoring)
   - [🔑 OAuth2](Global-OAuth2)
