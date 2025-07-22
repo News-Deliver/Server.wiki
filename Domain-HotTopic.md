@@ -48,6 +48,24 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 ```
 GET /api/hottopic
 ```
+
+API 응답 예시
+```
+[
+  {
+    "topicRank": 1,
+    "keyword": "총선",
+    "keywordCount": 452,
+    "topicDate": "2025-07-22"
+  },
+  {
+    "topicRank": 2,
+    "keyword": "폭염",
+    "keywordCount": 389,
+    "topicDate": "2025-07-22"
+  }
+]
+```
 ---
 
 ### 2. 캐시 기반 응답 속도 최적화
