@@ -62,10 +62,10 @@ GET /api/hottopic
 
 - 수집 배치가 실패했거나 테스트가 필요한 경우, 관리자가 수동으로 핫토픽 생성을 트리거할 수 있습니다.
 
-🛠 관련 API
+관련 API
 
 ```
-POST /api/admin/hottopic/refresh
+POST /api/admin/hottopic
 ```
 
 ---
@@ -81,5 +81,5 @@ POST /api/admin/hottopic/refresh
 
 - 키워드 추출에 형태소 분석기(Nori Analyzer 또는 커스텀 필터)를 적용하여 의미 없는 단어 제거
 - 일간 단위의 분석으로 날짜 기준의 정확성 유지
-- 추후 `주간`, `월간`, `지역별` 분석 기능으로 확장 가능
+
 
