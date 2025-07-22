@@ -21,8 +21,22 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 
 
 ## 📂디렉토리 구조
-
-<img width="532" height="740" alt="image" src="https://github.com/user-attachments/assets/acf13fc0-d2e9-44e3-b988-d7a61a4c6a06" />
+```
+📁 HotTopic
+├── controller
+│   ├── HotTopicAdminController.java
+│   └── HotTopicController.java
+├── dto
+│   └── HotTopicResponseDTO.java
+├── entity
+│   └── HotTopic.java
+├── exception
+│   └── HotTopicException.java
+├── repository
+│   └── HotTopicRepository.java
+└── service
+    └── HotTopicService.java
+```
 
 
 | 계층         | 책임 설명                                                   |
