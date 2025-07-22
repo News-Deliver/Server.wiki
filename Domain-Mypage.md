@@ -67,7 +67,7 @@ POST /api/setting
 * 마이페이지에서 여러 개의 조건을 저장해두고 확인할 수 있습니다.
 
 ```http
-GET /api/setting/user/{userId}
+GET /api/setting
 ```
 
 ---
