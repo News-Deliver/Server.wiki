@@ -93,11 +93,16 @@ DELETE /api/setting/{id}
 
 ---
 
-### 5. 예외 처리 흐름
+## ❗ 예외 처리 흐름
 
-* 유효하지 않은 ID 요청 시: `SETTING_NOT_FOUND`
-* 본인 설정이 아닌 요청 시: `SETTING_ACCESS_DENIED`
-* 필수값 누락 시: `INVALID_SETTING_REQUEST`
+| 예외 코드                  | 설명                                                              | HTTP 상태 코드         |
+|----------------------------|-------------------------------------------------------------------|------------------------|
+| SETTING_ERROR_901          | 설정 ID에 해당하는 설정을 찾을 수 없습니다.                              | `404 Not Found`        |
+| SETTING_ERROR_902          | 다른 사용자의 설정에 접근을 시도한 경우.                                 | `403 Forbidden`        |
+| SETTING_ERROR_903          | 설정 생성 중 서버 내부 오류 발생.                                     | `500 Internal Server Error` |
+| SETTING_ERROR_904          | 설정 수정 중 서버 내부 오류 발생.                                     | `500 Internal Server Error` |
+| SETTING_ERROR_905          | 설정 삭제 중 서버 내부 오류 발생.                                     | `500 Internal Server Error` |
+| SETTING_ERROR_906          | 사용자가 설정 가능한 최대 개수를 초과한 경우.   
 
 ---
 
