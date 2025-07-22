@@ -31,14 +31,8 @@
 3. DB 저장 및 Elasticsearch 색인 처리
 
 ```
-Scheduler → BatchService → News API → Repository + ES 저장
+Scheduler → BatchService → News API → DB + ES 저장
 ```
-
-#### 검색 기능
-
-1. 사용자가 키워드 기반 검색 요청
-2. Elasticsearch 쿼리 실행
-3. 정렬된 결과 반환
 
 ---
 
@@ -54,7 +48,6 @@ Scheduler → BatchService → News API → Repository + ES 저장
 ### 기타
 
 - 뉴스 수집은 `/api/admin/batch` API 또는 스케줄러로 실행
-- 향후 트렌드 분석, 키워드 클러스터링 기능 추가 예정
 
 ---
  
