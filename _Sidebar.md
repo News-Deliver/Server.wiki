@@ -13,25 +13,19 @@
 
 - [📦 디렉토리 구조](기능구현)
 
----
+  ### 🧩 도메인 문서
+  - [🔹 Auth](Auth)
+  - [🔸 HotTopic](HotTopic)
+  - [🟢 Kakao](Kakao)
+  - [🟣 Mypage](Mypage)
+  - [🔴 SubServices](SubServices)
 
-## 🧩 도메인 문서
-
-- [🔹 Auth](Auth)
-- [🔸 HotTopic](HotTopic)
-- [🟢 Kakao](Kakao)
-- [🟣 Mypage](Mypage)
-- [🔴 SubServices](SubServices)
-
----
-
-## 🌐 글로벌 영역
-
-- [⚙️ Config](Config)
-- [🚨 Exception](Exception)
-- [🔐 JWT](JWT)
-- [🧠 NewsMonitoring](NewsMonitoring)
-- [🔑 OAuth2](OAuth2)
-- [🟥 Redis](Redis)
-- [📦 ResponseObject](ResponseObject)
-- [🕓 Scheduler](Scheduler)
+  ### 🌐 글로벌 영역
+  - [⚙️ Config](Config)
+  - [🚨 Exception](Exception)
+  - [🔐 JWT](JWT)
+  - [🧠 NewsMonitoring](NewsMonitoring)
+  - [🔑 OAuth2](OAuth2)
+  - [🟥 Redis](Redis)
+  - [📦 ResponseObject](ResponseObject)
+  - [🕓 Scheduler](Scheduler)
