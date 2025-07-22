@@ -1,6 +1,6 @@
 # Mypage
 
-## 디렉토리구조
+## 📂디렉토리구조
 ```
 📁 Mypage
 ├── controller
