@@ -1,23 +1,37 @@
-## 📦 Baemin 프로젝트 디렉토리 구조
+## 🧭 문서 목차
 
-### 📁 Domain
-- [🔹 Auth](Domain-Auth)
-- [🔸 HotTopic](Domain-HotTopic)
-- [🟢 Kakao](Domain-Kakao)
-- [🟣 Mypage](Domain-Mypage)
-- [🔴 SubServices](Domain-SubServices)
-
-### 🌐 Global
-- [⚙️ Config](Global-Config)
-- [📰 News](Global-News)
-- [🧠 NewsMonitoring](Global-NewsMonitoring)
-- [🔐 JWT](Global-JWT)
-- [🔑 OAuth2](Global-OAuth2)
-- [🟥 Redis](Global-Redis)
-- [🕓 Scheduler](Global-Scheduler)
+- [🏠 Home](Home)
+- [🛠 Development Guide](Development-Guide)
+- [🗂 ERD 다이어그램](ERD-다이어그램)
+- [📋 Ground Rule](Ground-Rule)
+- [🗒 Service Planning](Service-Planning.md)
+- [🧑‍💻 회의](회의)
 
 ---
 
-### 🧾 기타
-- [기능구현](기능구현)
-- [회의](회의)
+## 🔧 기능구현
+
+- [📦 디렉토리 구조](기능구현)
+
+---
+
+## 🧩 도메인 문서
+
+- [🔹 Auth](Auth)
+- [🔸 HotTopic](HotTopic)
+- [🟢 Kakao](Kakao)
+- [🟣 Mypage](Mypage)
+- [🔴 SubServices](SubServices)
+
+---
+
+## 🌐 글로벌 영역
+
+- [⚙️ Config](Config)
+- [🚨 Exception](Exception)
+- [🔐 JWT](JWT)
+- [🧠 NewsMonitoring](NewsMonitoring)
+- [🔑 OAuth2](OAuth2)
+- [🟥 Redis](Redis)
+- [📦 ResponseObject](ResponseObject)
+- [🕓 Scheduler](Scheduler)
