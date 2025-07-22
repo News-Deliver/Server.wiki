@@ -24,16 +24,24 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 
 ```
 HotTopic/
-├── Controller/
-│ └── HotTopicController.java
-├── DTO/
-│ └── HotTopicResponseDTO.java
-├── Entity/
-│ └── HotTopic.java
-├── Repository/
-│ └── HotTopicRepository.java
-├── Service/
-│ └── HotTopicService.java
+├── controller/
+│ ├── HotTopicAdminController.java # 관리자 전용 핫토픽 API
+│ └── HotTopicController.java # 사용자용 핫토픽 조회 API
+│
+├── dto/
+│ └── HotTopicResponseDTO.java # 응답용 DTO (rank, keyword 등 포함)
+│
+├── entity/
+│ └── HotTopic.java # HotTopic Entity (DB 테이블 매핑)
+│
+├── Exception/
+│ └── HotTopicException.java # 도메인 전용 예외 처리 클래스
+│
+├── repository/
+│ └── HotTopicRepository.java # JPA Repository (조회, 정렬)
+│
+└── service/
+└── HotTopicService.java # 비즈니스 로직 처리 (조회, 캐시 적용 등)
 ```
 
 ```
