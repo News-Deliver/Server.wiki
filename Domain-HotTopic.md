@@ -22,27 +22,8 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 
 ## 📂 디렉토리 구조
 
-```
-HotTopic/
-├── controller/
-│ ├── HotTopicAdminController.java # 관리자 전용 핫토픽 API
-│ └── HotTopicController.java # 사용자용 핫토픽 조회 API
-│
-├── dto/
-│ └── HotTopicResponseDTO.java # 응답용 DTO (rank, keyword 등 포함)
-│
-├── entity/
-│ └── HotTopic.java # HotTopic Entity (DB 테이블 매핑)
-│
-├── Exception/
-│ └── HotTopicException.java # 도메인 전용 예외 처리 클래스
-│
-├── repository/
-│ └── HotTopicRepository.java # JPA Repository (조회, 정렬)
-│
-└── service/
-└── HotTopicService.java # 비즈니스 로직 처리 (조회, 캐시 적용 등)
-```
+<img width="532" height="740" alt="image" src="https://github.com/user-attachments/assets/acf13fc0-d2e9-44e3-b988-d7a61a4c6a06" />
+
 
 ```
 
