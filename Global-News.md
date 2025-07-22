@@ -1,3 +1,18 @@
+```
+📁 News
+├── Batch
+│   ├── configuration
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── listener
+│   └── service
+└── ElasticSearch
+    ├── configuration
+    ├── controller
+    ├── dto
+    └── service
+```
 ---
 
 ### 역할 및 책임
