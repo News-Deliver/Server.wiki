@@ -147,7 +147,7 @@ public ItemReader<NewsItemDTO> apiReader(
 
 ---
 
-### 3. "Writer 구조" 섹션에 JDBC Writer 삽입 (JPA 대비 개선점 강조)
+### 3. "Writer 구조" 섹션에 JDBC Writer 삽입
 
 ## JDBC Batch 기반 Writer 구성
 
@@ -186,7 +186,6 @@ Start
   ↓
   \[Processor]
 * 중복/결측 필터링
-* DTO → Entity 변환
 
   ↓
   \[Writer]
