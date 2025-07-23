@@ -86,7 +86,6 @@ Job → Step → Reader → Processor → Writer
 - 기존 방식: API 100건 호출 → JPA 100번 insert → 비효율적
 - 개선 방식: 최대 10,000건 적재 후 일괄 insert → **DB 액세스 횟수 대폭 감소**
 - 결과: 처리 속도 및 자원 사용량 개선, 운영 안정성 향상
-```
 
 ---
 
