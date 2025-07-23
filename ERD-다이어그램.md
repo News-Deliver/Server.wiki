@@ -89,5 +89,6 @@
   * `published_at`, `title`, `publisher` 복합 인덱스로 중복 뉴스 제거 최적화
   * `sections`, `published_at` 기반의 조건 검색 성능 개선
 
+---
 
 
