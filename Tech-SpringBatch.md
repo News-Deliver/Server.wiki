@@ -171,10 +171,9 @@ public ItemWriter<News> newsWriter(DataSource dataSource) {
 
 ---
 
-```md
+
 ## 전체 흐름 요약
 
-````
 
 Start
 ↓
