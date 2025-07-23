@@ -58,7 +58,7 @@ HotTopic 도메인은 매일 수집된 뉴스 데이터를 분석하여, 특정 
 
 관련 API
 
-```
+```http
 GET /api/hottopic
 ```
 
@@ -95,7 +95,7 @@ API 응답 예시
 
 관련 API
 
-```
+```http
 POST /api/admin/hottopic
 ```
 
