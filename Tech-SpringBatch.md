@@ -80,7 +80,6 @@ Job → Step → Reader → Processor → Writer
 
 ### 1. "Batch 구성 예시" 섹션에 Job/Step 정의 코드 삽입
 
-````
 ## Batch Job 구성 예시
 
 뉴스 수집 배치는 Job-Step 구조로 구성되며, 한 번의 실행으로 최대 10,000건까지 뉴스 데이터를 수집 및 저장합니다.
@@ -118,7 +117,6 @@ public Step newsDataSaveStep(JobRepository jobRepository,
 
 ### 2. "API 기반 ItemReader" 섹션에 `apiReader` 일부 삽입
 
-```
 ## API 기반 뉴스 Reader 구성
 
 ```java
@@ -151,7 +149,6 @@ public ItemReader<NewsItemDTO> apiReader(
 
 ### 3. "Writer 구조" 섹션에 JDBC Writer 삽입 (JPA 대비 개선점 강조)
 
-```md
 ## JDBC Batch 기반 Writer 구성
 
 ```java
@@ -206,8 +203,6 @@ Start
 | Job/Step 정의 | `newsDataSaveJob`, `newsDataSaveStep` | 구조 설명 및 chunk 처리 흐름 강조 |
 | Reader 구성   | `apiReader`, `ListItemReader`         | 도메인 기반 뉴스 수집 로직 시각화    |
 | Writer 구성   | `JdbcBatchItemWriter`                 | 성능 최적화 및 JPA 대비 장점 부각  |
-
----
 
 ---
 
