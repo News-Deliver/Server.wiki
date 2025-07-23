@@ -8,6 +8,7 @@
 | **Backend - Sub**  | 류성열   | 더보기 & AI 요약 기능 API |
 | **Frontend**       | 류성열   | React 전체 구조 설계 |
 | **Backend - Auth** | 문준원   | OAuth2 인증/인가, JWT, 캘린더 API |
+| **AWS - EC2** | 문준원   | AWS EC2, Amplify, Route 53, RDS 설정 |
 | **Backend - MyPage** | 문준원 | 설정 페이지 API (저장/수정), 스케줄러 포함 |
 | **Backend - HotTopic** | 김원중 | 핫토픽 키워드 API 개발 |
 | **Backend - Message** | 정다음 | 카카오 전송 서비스 API |
