@@ -6,6 +6,7 @@
 - [📋 Ground Rule](Ground-Rule)
 - [🗒 Service Planning](Service‐Planning)
 - [🧑‍💻 회의](회의)
+- [⚙️ 기술스택](기술스택)
 - [📌 트러블슈팅](트러블슈팅)
 ---
 
